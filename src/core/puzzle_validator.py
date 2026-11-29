@@ -1,5 +1,3 @@
-"""Validation and normalization for Griductive puzzle JSON schema v1.0."""
-
 from typing import TYPE_CHECKING, Any, Callable, Mapping, Optional
 
 from src.core.character import Character

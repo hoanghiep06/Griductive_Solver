@@ -1,5 +1,3 @@
-"""Shared base QWidget providing a cached full-bleed backdrop + scrim layer (Phase 2)."""
-
 from __future__ import annotations
 
 from typing import Optional

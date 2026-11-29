@@ -1,24 +1,3 @@
-"""PortraitRegistry — Manifest-driven 2D character portrait lookup & QPixmap cache.
-
-Key responsibilities (Phase B, C, G, H):
-1. Parses ``assets/characters/portrait_manifest.json`` ONCE (46 portrait PNGs,
-   12 professions, 15 official puzzle IDs, 250 ``(puzzle_id, cell_id)`` slots).
-2. Enforces strict ``(puzzle_id, cell_id)`` lookup:
-   - NEVER guesses by ``character_name``, ``profession``, or ``cell_id`` alone.
-   - NEVER maps ``MOCK_*`` demo puzzle IDs to official ``3x3_01..5x5_05`` IDs.
-   - Verifies ``expected_name`` and ``expected_profession`` when supplied; if
-     public metadata mismatches the manifest entry, logs a warning and returns
-     ``None`` (triggering intentional fallback rather than showing the wrong
-     person/profession).
-3. Two-tier ``QPixmap`` cache:
-   - Base cache keyed by resolved ``Path`` (at most 46 decoded pixmaps shared
-     across all 250 slots).
-   - Scaled cache keyed by ``(Path, width, height)`` so ``CharacterCard.paint()``
-     and 3D ``CardFlipAnimation`` frames perform zero disk I/O or rescaling.
-4. Strictly presentation-only: contains ZERO ``GameEngine``, ``hidden_solution``,
-   SAT, DPLL, or verdict logic.
-"""
-
 from __future__ import annotations
 
 from dataclasses import dataclass

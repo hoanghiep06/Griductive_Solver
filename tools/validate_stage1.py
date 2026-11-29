@@ -1,4 +1,3 @@
-"""Validate all maps with reference certificates and the production pipeline."""
 import json
 from pathlib import Path
 import sys

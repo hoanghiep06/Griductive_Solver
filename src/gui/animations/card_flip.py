@@ -1,11 +1,3 @@
-"""Physical 3D perspective card-flip math & Qt animation driver (Phase 5.1).
-
-Implements TRUE projective 3D Y-axis rotation via an explicit homogeneous
-perspective ``QTransform`` (NOT fake 2D ``scaleX``), paired with physical
-anticipation lift, dynamic offset shadow, metallic card-edge thickness near
-90 deg, directional angle lighting, and non-mirrored front face switching.
-"""
-
 from __future__ import annotations
 
 from dataclasses import dataclass

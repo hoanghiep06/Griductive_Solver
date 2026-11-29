@@ -1,5 +1,3 @@
-"""Orchestrate the independent tutorial; never touches PlayController.session."""
-
 import logging
 
 from PySide6.QtCore import QObject

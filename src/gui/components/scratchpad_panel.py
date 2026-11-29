@@ -1,10 +1,3 @@
-"""ScratchpadPanel — free-form personal notes (\"Nháp\") beside the board.
-
-Presentation-only: never touches GameEngine / SAT / hints. The text and the
-per-card draft marks are the player's own memory aids and are cleared on
-Restart / new case by GameplayScreen.
-"""
-
 from __future__ import annotations
 
 from typing import Optional

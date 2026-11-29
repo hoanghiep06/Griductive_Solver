@@ -1,4 +1,3 @@
-"""Independent negative cases, exact support, CNF truth tables and integration."""
 import copy
 from dataclasses import replace
 from itertools import combinations, product

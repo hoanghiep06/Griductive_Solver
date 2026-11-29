@@ -1,10 +1,3 @@
-"""Constructive, seeded campaign motifs with public reveal dependencies.
-
-Every stage has a guaranteed entry deduction from two/three clues, followed
-by a new clue which resolves the stage's initially ambiguous pair. Final
-publication additionally certifies the *actual* deduction path and difficulty.
-"""
-
 from collections import Counter
 import random
 

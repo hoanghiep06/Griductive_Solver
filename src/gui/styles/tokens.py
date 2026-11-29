@@ -1,24 +1,3 @@
-"""Centralized 3-layer Design Token System V2 for GRIDUCTIVE — Detective Editorial.
-
-Pure Python configuration module (zero PySide6 / Qt runtime dependency) so both
-Phase 1 validation tests and Phase 2+ QSS/QPainter modules share one single
-source of truth without hardcoded hex colors or magic pixel constants.
-
-Architecture (Design System V2 — "Detective Editorial / Modern Case Files"):
-    Layer 1: PRIMITIVE_COLORS (core nocturne + warm archival paper primitives)
-    Layer 2: COLORS / SPACING / GEOMETRY / TYPOGRAPHY / ANIMATION (semantic tokens)
-    Layer 3: COMPONENT_TOKENS (component-level defaults)
-
-Dual-Material Surface System:
-    - Cinematic Nocturne Layer: Midnight Navy & Deep Ink for Main Menu city
-      atmosphere and the interactive GameBoard stage (maximizes 3D Card Flip,
-      A01/A02 artwork, Gold Selection, and Cyan Evidence Glow contrast).
-    - Warm Paper Editorial Layer: Warm Paper (#F3E9D6), Pale Ivory (#FAF7F0),
-      Linen (#E6DAC4), Deep Ink (#152437), Brick Red (#A6352E), and Antique
-      Brass (#7C5821 / #C99D55) for About Dossier, Level Selection Case Archive,
-      Gameplay Evidence/Trace Dossiers, and Results Case-Closed Sheet.
-"""
-
 from __future__ import annotations
 
 from dataclasses import dataclass

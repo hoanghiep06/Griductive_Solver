@@ -1,5 +1,3 @@
-"""Test tập chứng cứ tối tiểu (evidence.py) và build_step với chứng cứ tối tiểu."""
-
 from itertools import product
 
 from src.agent.deduction_trace import DeductionTrace, build_step

@@ -1,10 +1,3 @@
-"""ProgressPanel — Compact Cream Editorial investigation progress strip.
-
-Displays ONLY public progress counts (revealed / total / remaining / percentage)
-and ``GameState`` supplied via public API. Never infers ``SOLVED`` from counts,
-never accesses ``hidden_solution``, and safely handles zero/invalid totals.
-"""
-
 from __future__ import annotations
 
 from typing import Optional

@@ -1,20 +1,3 @@
-"""Dynamic N×N GameBoard built on QGraphicsView & QGraphicsScene (Phase 3–5).
-
-Canonical file preserved from ``docs/STAGE2_SHARED_BASELINE.md`` §5.
-Supports 3×3 (EXPANDED), 4×4 (STANDARD), and 5×5 (COMPACT) boards constructed
-strictly from public snapshots without hardcoding cell counts, without reading
-puzzle JSON files, and without running any SAT/DPLL/Controller logic.
-
-Phase 5 adds ``MotionCoordinator`` integration for:
-    - Physical 3D projective card reveal flips (``reveal_card`` / ``cancel_animations``)
-    - Luminous cyan clue highlight with pulse & smooth fade-out
-    - Reduced-motion support with queued completion handshake
-
-Rule effects (GLOBAL / PROFESSION / PARITY / COUNT_COMPARE / IMPLIES) are drawn by
-``RuleEffectsLayer`` (``animations/rule_effects.py``). Clue strips under revealed
-cards and private Nháp draft marks are forwarded from ``CharacterCard``.
-"""
-
 from __future__ import annotations
 
 import logging

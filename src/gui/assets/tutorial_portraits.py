@@ -1,9 +1,3 @@
-"""Explicit portrait slots for the tutorial, independent of the 250 case slots.
-
-Reuses the registry's validated path lookup and pixmap caches. Character names
-and professions come only from public metadata, never from the solution key.
-"""
-
 from src.gui.assets.portrait_registry import PortraitMappingEntry, PortraitRegistry
 
 

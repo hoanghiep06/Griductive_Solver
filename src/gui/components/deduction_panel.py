@@ -1,22 +1,3 @@
-"""DeductionPanel — Investigation Notebook Timeline & Compact Collapsible Hint UI.
-
-Renders ONLY accepted deduction steps supplied via ``DeductionStepView`` and
-temporary non-mutating hints supplied via ``HintView``.
-Never runs DPLL, never fabricates proof steps, and preserves strict separation
-between accepted deduction history and temporary hints per
-``docs/STAGE2_API_CONTRACT.md`` §D.
-
-Visual Design (Cream Detective Editorial):
-    - Investigation Notebook Timeline with warm-brass vertical rail and crisp
-      ink-navy circular step markers (01, 02, ...) separated by thin hairlines.
-    - Truthful step labels derived strictly from DTO data (never fabricates
-      Hypothesis / Contradiction steps when the Agent does not provide them).
-    - Compact collapsible Hint strip on warm beige with brass accent rail,
-      expand/collapse detail control, and dismiss button (never an oversized
-      yellow debug box).
-    - Purposeful compact empty state with vector notebook glyph.
-"""
-
 from __future__ import annotations
 
 from typing import Any, Iterable, Optional

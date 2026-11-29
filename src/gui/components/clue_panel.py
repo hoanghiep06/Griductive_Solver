@@ -1,18 +1,3 @@
-"""CluePanel — Editorial Evidence Ledger displaying revealed public clues.
-
-Displays ONLY public clues supplied via ``PublicClueView`` (normalized via
-``normalize_clue_view``). Never computes clue regions, never evaluates SAT/DPLL,
-and never reads unrevealed clues or ``puzzles/*.json``.
-
-Visual Design (Cream Detective Editorial):
-    - Unified Soft Ivory (#FBF7F0) Evidence Cards with single 1px hairline border.
-    - Production 8-icon Vietnamese RGBA clue badges (512x512 cached via PixmapLoader,
-      rendered crisply at 52x52 with High-DPI awareness and zero dark box frame).
-    - Custom-painted circular archival check toggle replacing unstyled system QCheckBox.
-    - Compact non-stretching inline reference chips (zero height jump on selection).
-    - Distinct Evidence Blue (#5B7FA3) selected rail — never Crimson error styling.
-"""
-
 from __future__ import annotations
 
 from typing import Any, Iterable, Optional

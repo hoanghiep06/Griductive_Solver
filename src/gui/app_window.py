@@ -1,14 +1,3 @@
-"""MainWindow application shell & presentation facade (Phase 2–4).
-
-Canonical file preserved from ``docs/STAGE2_SHARED_BASELINE.md`` §5.
-Implements the full ``ViewPort`` presentation facade (``STAGE2_API_CONTRACT.md`` §D)
-and forwards all GUI → Controller intent signals (§C) exactly once.
-
-When Hiệp integrates ``GameController``, passing ``demo_navigation=False``
-disables all standalone demo helpers so Controller has 100% authority over
-navigation, state transitions, notifications, hints, and results.
-"""
-
 from __future__ import annotations
 
 from typing import Any, Iterable, Optional

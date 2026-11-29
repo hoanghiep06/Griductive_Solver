@@ -1,5 +1,3 @@
-"""Design system styling tokens & ThemeManager for Griductive GUI."""
-
 from src.gui.styles.theme_manager import ThemeManager, build_qss_variables, render_stylesheet
 from src.gui.styles.tokens import (
     ANIMATION,

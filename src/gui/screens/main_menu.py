@@ -1,14 +1,3 @@
-"""MainMenuScreen — Archival Notched Parchment Hero Dossier over Nocturne Detective Office.
-
-Presents GRIDUCTIVE SOLVER on a cozy atmospheric detective office backdrop (A03
-with breathing lamp warmth & floating golden dust motes), centered around a
-2-layer vintage notched-corner parchment dossier card fastened with a top-left
-3D brass binder clip, subtle magnifying glass / footprint / skyline watermarks,
-bottom-right crimson wax seal with golden scales of justice, cartoon detective
-emblem + wide GRIDUCTIVE logo, Display Serif headline, and 3 tactile beveled
-editorial action buttons (Play / About / Exit).
-"""
-
 from __future__ import annotations
 
 import math

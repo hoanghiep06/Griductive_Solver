@@ -1,9 +1,3 @@
-"""
-Doi chieu CNF (extended_clues) voi Direct Evaluator (semantic_eval) tren MOI
-trang thai ban co 3x3 (512 trang thai). Chay:  python -m tests.test_extended_clues_semantic
-Voi moi (clue, board): so nghiem day du cua CNF khi co dinh cac bien o phai
-bang 1 neu board thoa man, 0 neu khong (=> bien phu duoc xac dinh duy nhat).
-"""
 import itertools
 from src.encoder.extended_clues import encode_extended
 from src.encoder.semantic_eval import evaluate_clue, violated_clues

@@ -1,10 +1,3 @@
-"""No-guess entailment over public CNF; no game or private puzzle input.
-
-The injected solver must implement ``solve(clauses) -> bool``. Use an explicit
-SolverAdapter when the team's DPLL eventually returns a different result type.
-No SAT algorithm or fallback is implemented here.
-"""
-
 from collections.abc import Callable, Mapping, Sequence
 from dataclasses import dataclass, field
 import re

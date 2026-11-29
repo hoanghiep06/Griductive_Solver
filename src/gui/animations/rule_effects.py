@@ -1,22 +1,3 @@
-"""Rule-specific visual effects layer for the GameBoard (Phase 5 extension).
-
-Presentation-only: receives *cell ids* and a clue *kind* from the board and
-draws overlay QGraphicsItems on the shared scene. It NEVER parses
-``Clue.parameters``, NEVER touches GameEngine / SAT, and works purely on
-card geometry (``card.pos()`` / ``card.card_rect()`` / ``card.public_data``).
-
-Supported effects
------------------
-GLOBAL      whole-board rule  : dashed board frame + scan beam + luminous wave rings
-PROFESSION  group by job      : teal rings + marching-ants chain + profession tag
-PARITY      even / odd        : pulsing rings (paired for even, travelling wave for odd)
-COMPARE     COUNT_COMPARE     : group A / group B rings pulsing in anti-phase + operator link
-IMPLIES     IF A THEN B       : curved arrow A -> B with travelling energy dot
-
-Animation is driven by ``tick(phase)`` which GameBoard calls from its ambient
-timer (~30 FPS). With ``animate=False`` (reduced motion) only static frames are drawn.
-"""
-
 from __future__ import annotations
 
 import math

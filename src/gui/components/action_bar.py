@@ -1,14 +1,3 @@
-"""ActionBar — Verdict Strip & Game Controls Bar (Phase 4).
-
-Strictly presentation & signal emission ONLY:
-- Emits ``verdict_requested(cell_id, verdict)``, ``level_selection_requested()``,
-  ``restart_requested()``, ``hint_requested()``, ``auto_solve_requested()``,
-  and ``back_requested()``.
-- Enforces enable/disable rules driven exclusively by public ``GameState`` and
-  currently selected ``PublicCharacterView``.
-- NEVER flips cards, NEVER mutates board state, NEVER runs Hint/Auto-Solve/SAT.
-"""
-
 from __future__ import annotations
 
 from typing import Optional

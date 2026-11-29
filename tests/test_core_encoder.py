@@ -1,5 +1,3 @@
-"""Standalone unit tests for VariableMap and CNFEncoder using Dict inputs."""
-
 from __future__ import annotations
 
 import itertools

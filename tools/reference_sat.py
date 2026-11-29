@@ -1,9 +1,3 @@
-"""Authoring/test-only CNF + MiniSat reference; never a production fallback.
-
-The team's encoder and DPLL remain untouched. Counting uses direct combinations
-with no auxiliary variables. Selector variables activate clue groups only in
-this analysis harness and are excluded from puzzle-variable statistics.
-"""
 from itertools import combinations
 
 from pysat.solvers import Solver

@@ -1,13 +1,3 @@
-"""AboutScreen — Archival Notched Parchment Dossier over Living Detective Desk.
-
-Presents GRIDUCTIVE SOLVER on a sunlit antique sepia office backdrop (courthouse
-etching, city skyline, walnut desk with vintage books, brass magnifying glass,
-and crimson wax-sealed envelope) with a centered 2-layer notched-corner archival
-parchment dossier sheet, tilted sepia Polaroid clipped with a brass binder clip,
-swallowtail ribbon section headers with vector icons, compact 5-member roster,
-and GitHub / Video links.
-"""
-
 from __future__ import annotations
 
 import math

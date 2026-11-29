@@ -1,5 +1,3 @@
-"""Independent tests use bounded exhaustive SAT, never a production fallback."""
-
 import copy
 from dataclasses import FrozenInstanceError
 from itertools import product

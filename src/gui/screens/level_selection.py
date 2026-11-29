@@ -1,15 +1,3 @@
-"""LevelSelectionScreen — Archival Master Dossier "Kho Hồ Sơ Vụ Án" over Living Noir Desk.
-
-Presents the 15 official cases grouped into 3 classic ribbon-headed folder columns
-(3×3 Cơ bản / 4×4 Nâng cao / 5×5 Phức tạp) inside a centered archival parchment
-sheet fastened with a top-left 3D brass binder clip, 4 filigree corners, faint
-sepia city etching, top-right crimson wax seal with braided twine, and an
-integrated bottom selection bar with vector indicators and luminous CTA button.
-
-Strictly presentation-only: renders ONLY public ``LevelSummary`` items supplied
-by Controller. Never reads puzzle files or hidden solutions.
-"""
-
 from __future__ import annotations
 
 import math

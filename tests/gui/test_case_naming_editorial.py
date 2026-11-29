@@ -1,5 +1,3 @@
-"""Tests for Option 1 Detective Editorial Case Naming across Archive & Gameplay."""
-
 from __future__ import annotations
 
 import ast

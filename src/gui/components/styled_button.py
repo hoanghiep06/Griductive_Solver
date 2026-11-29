@@ -1,14 +1,3 @@
-"""StyledButton accessible desktop button primitive (Design System V2).
-
-Supports clear multi-tier visual hierarchy across both Nocturne (dark) and
-Warm Paper (editorial) surfaces:
-    - Dark surfaces:  primary (Brass/Gold CTA), secondary (Editorial Ink-Outline),
-                      ghost (Quiet minimal), tertiary (Subtle text/hairline),
-                      danger (Crimson verdict), success (Innocent Teal verdict)
-    - Paper surfaces: inkPrimary (Deep Ink CTA), paperSecondary (Ivory Ink-Outline),
-                      paperGhost (Quiet archival link-button)
-"""
-
 from __future__ import annotations
 
 from typing import Optional

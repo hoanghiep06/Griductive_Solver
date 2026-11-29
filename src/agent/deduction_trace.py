@@ -1,23 +1,3 @@
-"""Module ghi vết suy luận chi tiết cho Logic Agent .
-
-Mỗi bước suy luận được ghi lại dưới dạng một ``DeductionStep`` bất biến.
-``DeductionTrace`` thu thập toàn bộ vết suy luận của một ván chơi và cung
-cấp các tiện ích xuất log / báo cáo.
-
-Thiết kế:
-  - Hoàn toàn tách biệt khỏi PublicKB, GameEngine và Encoder — trace chỉ
-    nhận dữ liệu đã được chuẩn bị sẵn từ LogicAgent.
-  - Mỗi ``DeductionStep`` ghi lại: nhân vật được lật, kết luận, phiên bản KB
-    tại thời điểm suy luận, chỉ số SAT, tập chứng cứ (manh mối và các ô đã
-    chứng minh), manh mối mới được mở, thời gian thực của cả bước và chuỗi
-    giải thích ngắn gọn bằng ngôn ngữ tự nhiên.
-  - ``DeductionTrace`` có trạng thái kết thúc (``TraceStatus``): đã giải xong,
-    bế tắc, hay KB mâu thuẫn; có thể ``clear()`` khi Restart và nạp lại từ JSON
-    bằng ``from_dict`` / ``load_json``.
-  - ``DeductionTrace`` không lưu trạng thái ẩn của puzzle (không có
-    hidden_solution, chỉ có public information).
-"""
-
 from __future__ import annotations
 
 import datetime

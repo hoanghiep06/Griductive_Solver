@@ -1,5 +1,3 @@
-"""AssetImageView primitive for cached aspect-ratio-safe image rendering (Phase 2)."""
-
 from __future__ import annotations
 
 from enum import Enum

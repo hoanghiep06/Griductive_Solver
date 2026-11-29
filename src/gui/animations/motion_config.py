@@ -1,10 +1,3 @@
-"""Centralized Motion Design System configuration for GRIDUCTIVE (Phase 5).
-
-Single source of truth for all animation durations, physical perspective
-constants, easing parameters, and reduced-motion preferences so no timing
-values are scattered across widgets.
-"""
-
 from __future__ import annotations
 
 from dataclasses import dataclass

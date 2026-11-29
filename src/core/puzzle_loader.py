@@ -1,5 +1,3 @@
-"""JSON file loader for validated Griductive puzzles."""
-
 import json
 from pathlib import Path
 from typing import Optional

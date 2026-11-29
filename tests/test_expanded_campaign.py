@@ -1,5 +1,3 @@
-"""Independent rule truth tables and campaign authoring guarantees."""
-
 from itertools import product
 import json
 import random

@@ -1,12 +1,3 @@
-"""Cached QPixmap and QIcon loader built on top of Phase 1 AssetRegistry.
-
-Design goals:
-    - Never decode large PNG source files inside paintEvent.
-    - Prefer non-destructive alpha-cleaned derived PNGs for A04/A07 by default.
-    - Handle missing or unreadable assets gracefully (return null QPixmap + log warning).
-    - Keep aspect-ratio scaling and Cover cropping deterministic and smooth.
-"""
-
 from __future__ import annotations
 
 import logging

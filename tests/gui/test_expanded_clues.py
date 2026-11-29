@@ -1,5 +1,3 @@
-"""Production public projection, pinned totals and transient scope previews."""
-
 from dataclasses import replace
 
 from PySide6.QtCore import QEvent, Qt

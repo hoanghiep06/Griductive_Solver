@@ -1,9 +1,3 @@
-"""Automated Phase 3 tests for GameBoard, CharacterCard, ClueHighlighter & A04 Emblem.
-
-Run headlessly with:
-    QT_QPA_PLATFORM=offscreen PYTEST_QT_API=pyside6 .venv/bin/python -m pytest tests/gui/test_phase3_gameboard_and_cards.py -v
-"""
-
 from __future__ import annotations
 
 import os

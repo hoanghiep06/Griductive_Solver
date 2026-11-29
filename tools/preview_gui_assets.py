@@ -1,16 +1,3 @@
-"""Bộ sinh trang xem trước Design System & Asset Contact Sheet cho Giai đoạn 1.
-
-Tạo ra:
-    1. ``docs/PHUOC_GUI_PHASE1_DESIGN_PREVIEW.html`` — Bảng xem trước trực quan
-       bằng tiếng Việt (giữ thuật ngữ kỹ thuật tiếng Anh) hiển thị đủ 18 PNG gốc
-       V1.2, so sánh làm sạch Alpha cho 3 ảnh RGBA trên nền #101B30, bảng màu
-       Design Tokens và kiểm định tương phản WCAG 2.1.
-    2. ``assets/derived/contact_sheet_v1_2.png`` — Ảnh contact sheet 18 tài nguyên
-       (khi môi trường Python có sẵn Pillow).
-
-Công cụ này KHÔNG tạo mới hình minh họa và KHÔNG sửa 18 file PNG gốc.
-"""
-
 from __future__ import annotations
 
 import html

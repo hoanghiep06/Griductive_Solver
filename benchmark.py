@@ -1,25 +1,3 @@
-"""
-Benchmark Automation Suite for Griductive Solver (Project 2 - CSC14003).
-Author: Huy (TV 4 - Benchmark Automation Lead)
-
-This script automates the evaluation of the No-Guess Griductive Solver across
-all 15 benchmark puzzles (3x3, 4x4, 5x5 stress tests).
-
-It records 10 metrics:
-- 6 Core Metrics (Required by Project Spec Section 4.5):
-    1. Primary and Auxiliary variables
-    2. CNF Clauses
-    3. SAT Calls
-    4. DPLL Decisions, Propagations, Backtracks
-    5. Deduction steps
-    6. Runtime (ms)
-- 4 Advanced / Derived Metrics (For Section 4.6 Report):
-    7. Status (SOLVED / TIMEOUT / STUCK)
-    8. Propagation-to-Decision ratio
-    9. Backtrack rate
-    10. Clause-to-Variable ratio (alpha)
-"""
-
 from __future__ import annotations
 
 import argparse

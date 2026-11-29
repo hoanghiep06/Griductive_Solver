@@ -1,11 +1,3 @@
-"""CaseTile — Compact archival case-index row for Kho Hồ Sơ Vụ Án (LevelSelectionScreen).
-
-Displays an official case index (``#01``..``#15``), clean Vietnamese editorial
-title, and color-coded Vietnamese difficulty badge without showing raw technical
-IDs. Renders a luminous antique-gold selection band with circular indicator when
-selected, plus a silky brass hover sheen on mouse enter.
-"""
-
 from __future__ import annotations
 
 from typing import Optional

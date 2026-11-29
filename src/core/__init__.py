@@ -1,5 +1,3 @@
-"""Griductive core models and game engine."""
-
 from src.core.character import Character
 from src.core.clue import Clue
 from src.core.entailment_result import EntailmentResult, EntailmentStatus

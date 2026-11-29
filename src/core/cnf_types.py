@@ -1,11 +1,3 @@
-"""Shared CNF data contract for the Encoder and DPLL modules.
-
-Literal: non-zero signed integer; positive means Criminal, negative means
-Innocent. Clause is a disjunction of literals. CNFFormula is a conjunction
-of clauses. The list-based representation is intentionally compatible with
-simple DPLL implementations and DIMACS-style inputs.
-"""
-
 from typing import TypeAlias, Iterable
 
 Literal: TypeAlias = int

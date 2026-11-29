@@ -1,9 +1,3 @@
-"""Automated Phase 2 UI Foundation & Application Framework tests (PySide6 + pytest-qt).
-
-Run headlessly with:
-    QT_QPA_PLATFORM=offscreen PYTEST_QT_API=pyside6 .venv/bin/python -m pytest tests/gui/test_phase2_ui_foundation.py -v
-"""
-
 from __future__ import annotations
 
 import os

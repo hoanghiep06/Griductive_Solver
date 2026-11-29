@@ -1,11 +1,3 @@
-"""Automated tests for Main Menu About button & dedicated AboutScreen.
-
-Covers all 17 verification items from the Main Menu About Screen Update spec.
-
-Run headlessly with:
-    QT_QPA_PLATFORM=offscreen PYTEST_QT_API=pyside6 .venv/bin/python -m pytest tests/gui/test_about_screen.py -v
-"""
-
 from __future__ import annotations
 
 import pytest

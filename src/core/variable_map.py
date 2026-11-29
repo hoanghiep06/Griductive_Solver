@@ -1,5 +1,3 @@
-"""Deterministic mapping between Griductive characters and SAT variables."""
-
 from dataclasses import dataclass
 import re
 from types import MappingProxyType

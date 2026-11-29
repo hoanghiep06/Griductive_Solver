@@ -1,27 +1,3 @@
-"""GameplayScreen integrating GĐ3 GameBoard with GĐ4 Dashboard panels.
-
-Layout:
-    - Top Bar: GRIDUCTIVE logo | Case ID & grid size | Demo switcher (dev-only) | GameState pill
-    - Non-blocking NotificationBanner (auto-hides when dismissed; never covers GameBoard)
-    - Main Workspace (QSplitter ~70% Board / ~30% Sidebar):
-        * Left: ``GameBoard``. Each revealed card carries its own public clue in a
-          strip right under the name frame (the old CluePanel is gone).
-        * Right: public counts + a fixed-size ``ClueReader``; tabbed personal
-          scratchpad (Nháp) and deduction journal.
-    - Bottom: ``ActionBar`` (Verdict Strip + Game Action Controls) | ``ProgressPanel``
-
-Clue visibility ("ẩn manh mối không quan trọng"):
-    A clue is *spent* when every cell it mentions is already revealed, or the player
-    double-clicked it. Spent clues collapse to a tiny chip. Fresh clues (owner just
-    flipped), the selected clue, and everything while "Hiện tất cả" is on stay open.
-
-Clue preview: hovering a clue strip previews its board effect (highlight + connectors);
-leaving restores the selected clue (or the previous highlight).
-
-Strictly presentation & signal forwarding ONLY — contains ZERO SAT, DPLL,
-Hint, Auto-Solve, or GameEngine logic.
-"""
-
 from __future__ import annotations
 
 from typing import Any, Iterable, Optional

@@ -1,5 +1,3 @@
-"""Pinned overview of already-public global constraints and proved counts."""
-
 from PySide6.QtCore import Qt, Signal
 from PySide6.QtWidgets import QFrame, QLabel, QVBoxLayout
 

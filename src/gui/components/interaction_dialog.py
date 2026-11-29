@@ -1,5 +1,3 @@
-"""Cinematic, reusable interaction dialog for restart and logic feedback."""
-
 from __future__ import annotations
 
 from typing import Optional

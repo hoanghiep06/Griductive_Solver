@@ -1,5 +1,3 @@
-"""Authoring checks: every scripted deduction is forced without hidden clues."""
-
 from itertools import product
 
 from src.core.game_engine import VerdictResponse

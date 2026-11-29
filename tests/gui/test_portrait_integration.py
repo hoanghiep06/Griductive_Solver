@@ -1,28 +1,3 @@
-"""Comprehensive automated tests for Character Portrait Integration (Phase J1–J5).
-
-Covers:
-    - J1. Manifest & Asset Integrity Tests (46 PNGs, 12 professions, 250 mappings across 15
-      official cases, 0 missing PNGs, 0 path traversal, 0 duplicate portraits inside any
-      single puzzle, exact cross-check against official public character data, and
-      non-destructive cleaned derivatives in assets/characters/portraits_clean/).
-    - J2. PortraitRegistry Tests ((puzzle_id, cell_id) resolution, distinct portraits across
-      puzzles for same cell_id and same character_name, MOCK_* exclusion,
-      expected_name/expected_profession mismatch rejection + warning, path traversal
-      rejection, missing key / bad file graceful fallback, 2-tier QPixmap cache consistency
-      & clear_cache_if_needed, and zero solver/engine imports).
-    - J3. CharacterCard Portrait Rendering Tests (has_portrait True on official cards in both
-      HIDDEN and REVEALED states, HIDDEN never leaks verdict in tooltip or state, REVEALED
-      preserves same portrait path/pixmap, fallback initials medallion when portrait_pixmap=None,
-      responsive display modes EXPANDED / STANDARD / COMPACT, and offscreen rendering).
-    - J4. Animation & Interaction Regression with Portraits (3D perspective card flip preserves
-      portrait before/at/after 90° midpoint without mirroring, emits animation_finished once,
-      cancel_animations emits animation_cancelled without animation_finished, reduced_motion,
-      highlight_cells glow, hover, selection, and same-topology board switch).
-    - J5. Full GUI Screen & Panel Regression with Official Public Roster Demo (MainMenu,
-      LevelSelection 15 official cases, Gameplay 3x3/4x4/5x5, About, Results, CluePanel,
-      DeductionPanel, ActionBar, ProgressPanel).
-"""
-
 from __future__ import annotations
 
 import ast

@@ -1,13 +1,3 @@
-"""Application-level ScreenRouter built on QStackedWidget.
-
-Distinction:
-    ``ScreenRouter`` ONLY handles Presentation-layer screen switching between
-    registered QWidget pages. It owns NO game state, NO GameEngine, and NO
-    Logic Agent state. In Phase 2 standalone demo mode, MainWindow wires simple
-    preview navigation; in later phases, Hiệp's GameController drives screen
-    transitions via MainWindow's ViewPort methods.
-"""
-
 from __future__ import annotations
 
 from enum import Enum

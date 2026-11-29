@@ -1,5 +1,3 @@
-"""SectionPlaceholder temporary container marking GĐ3/GĐ4 extension slots (Phase 2)."""
-
 from __future__ import annotations
 
 from typing import Optional

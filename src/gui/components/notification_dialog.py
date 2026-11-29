@@ -1,17 +1,3 @@
-"""Notification UI components & reusable How to Play dialog (Phase 4–5).
-
-Provides:
-- ``NotificationBanner``: non-blocking, dismissible notification bar with
-  restrained Enter/Exit fade motion (210 ms / 170 ms), auto-dismiss for normal
-  notices, persistent hold for critical errors, deduplication, and
-  reduced-motion support.
-- ``NotificationDialog``: optional modal detail dialog for critical/long alerts.
-- ``HowToPlayDialog``: clean modal guide explaining No-Guess rules & 6 clue icons.
-
-Strictly presentation-only: displays ``ActionResult`` messages supplied by
-Controller without altering game state or revealing cards.
-"""
-
 from __future__ import annotations
 
 from typing import Any, Optional

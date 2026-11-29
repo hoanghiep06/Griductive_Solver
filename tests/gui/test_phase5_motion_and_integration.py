@@ -1,22 +1,3 @@
-"""Comprehensive automated Phase 5 tests: 3D Card Flip, Evidence Glow & Controller Contract.
-
-Covers all Section 14 (14.1–14.7) criteria and Edge Cases A–J:
-    - 14.1 Physical 3D Perspective Card Flip (true projective trapezoid math,
-           non-mirrored front at 180 deg, completion once, cancel never completes,
-           reentrancy, already-revealed, restart/load/close during flip)
-    - 14.2 Luminous Evidence Highlight (light-up, bounded pulse -> steady hold,
-           fade-out, invalid/empty IDs, Selected+Highlighted coexistence, zero logic)
-    - 14.3 Hover & Selection Feedback (no grid pos drift, keyboard focus, hover != select)
-    - 14.4 Professional Notification Motion (Accepted/Not Provable/Contradicted/Error,
-           deduplication, persistence vs auto-dismiss, enter/exit, zero reveal)
-    - 14.5 Controller Contract & Sequential Auto-Solve Hook + Zero domain imports
-    - 14.6 Reduced-Motion Mode (instant update + queued single completion, no deadlock)
-    - 14.7 5x5 Corner Flip & Responsive Regression across 1280x720 .. 1920x1080
-
-Run headlessly with:
-    QT_QPA_PLATFORM=offscreen PYTEST_QT_API=pyside6 .venv/bin/python -m pytest tests/gui/test_phase5_motion_and_integration.py -v
-"""
-
 from __future__ import annotations
 
 import os

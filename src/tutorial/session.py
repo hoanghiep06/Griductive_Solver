@@ -1,5 +1,3 @@
-"""Tutorial progression with real SAT proofs and no access to hidden answers."""
-
 from src.agent.entailment import EntailmentChecker
 from src.controller.gameplay_session import GameplaySession
 from src.core.game_engine import VerdictResponse

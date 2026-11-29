@@ -1,14 +1,3 @@
-"""
-Modern Aesthetic Benchmark Visualization for Griductive Solver (Project 2 - CSC14003).
-Author: Huy (TV 4 - Benchmark Automation Lead)
-
-Redesigned with modern, publication-grade aesthetics:
-- Tailwind / Modern Minimalist color palette (Indigo, Cyan, Rose/Coral)
-- Frameless clean layout with subtle slate gridlines and despine styling
-- Elegant typography, badges, and clean metric annotations
-- 300 DPI high-resolution output for report inclusion
-"""
-
 from __future__ import annotations
 
 import argparse

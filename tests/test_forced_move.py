@@ -1,5 +1,3 @@
-"""Test analyze_public_kb (đường suy luận dùng chung) bằng encoder/checker giả."""
-
 from itertools import product
 from types import SimpleNamespace
 

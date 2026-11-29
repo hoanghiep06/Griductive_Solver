@@ -1,5 +1,3 @@
-"""CNF encoding and variable mapping utilities for Griductive."""
-
 from .cnf_encoder import CNFEncoder, EncodedKB
 from .variable_map import (
     CharacterEntry,

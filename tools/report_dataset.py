@@ -1,4 +1,3 @@
-"""Recompute baseline/V2 measurements and write an evidence-backed report."""
 import json
 from pathlib import Path
 from itertools import product

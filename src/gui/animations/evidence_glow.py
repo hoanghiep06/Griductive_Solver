@@ -1,16 +1,3 @@
-"""Luminous Evidence Highlight animation controller (Phase 5.2).
-
-Drives lightweight per-card ``glow_intensity`` and ``glow_pulse`` painter
-properties on ``CharacterCard`` items supplied by Controller (NEVER parses
-clue logic or resolves grid regions).
-
-Timeline (default):
-    - Light Up:  0 .. 180 ms (0.0 -> 1.0, OutCubic)
-    - Pulse:     180 .. 650 ms (2 restrained cyan luminance waves -> steady hold 0.86)
-    - Hold:      Steady at 0.86 until cleared or changed (NEVER infinite pulse)
-    - Fade Out:  180 ms smooth decay -> 0.0
-"""
-
 from __future__ import annotations
 
 import math

@@ -1,9 +1,3 @@
-"""Named spatial regions, independent of SAT variables and hidden statuses.
-
-Coordinates are zero-based. Odd boards exclude the middle row/column from
-both halves; CENTER is the interior (all cells except the outer border).
-"""
-
 SPATIAL_REGIONS = frozenset({
     "CORNERS", "BORDER", "CENTER", "TOP_HALF", "BOTTOM_HALF", "LEFT_HALF", "RIGHT_HALF",
 })

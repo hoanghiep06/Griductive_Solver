@@ -1,11 +1,3 @@
-"""Exhaustive sequential-solvability analysis for small puzzles.
-
-This checker is intended for puzzle authoring and regression tests, not as the
-runtime deduction agent. It deliberately uses the direct semantic evaluator
-and enumerates complete assignments, so it is independent from the CNF Encoder
-and DPLL implementation.
-"""
-
 from dataclasses import dataclass
 from enum import Enum
 from itertools import product

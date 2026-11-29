@@ -1,19 +1,3 @@
-"""Automated tests for Animate UI Expressive Motion Tokens & Qt6 Behaviors.
-
-Covers:
-    - Animate UI spring physics (SPRING_PRESS, SPRING_POP, SPRING_CHECK_POP,
-      SPRING_PROGRESS, SPRING_NUMBER) & tempo scaling invariants
-    - Role-based cubic-bezier curves (EASE_OUT, EASE_SOFT, EASE_AWAY) & damped shake
-    - CharacterCard tactile press (mouse + keyboard), verdict landing burst,
-      hint arrival pulse, contradiction shake + flash, and reduced-motion bypass
-    - ProgressPanel spring bar animation + synchronous text preservation
-    - CluePanel & DeductionPanel expressive list entrance + reduced motion
-    - ResultsScreen Case Closed stamp, finite particles, Counting Number roll-up,
-      synchronous metric availability, and reduced-motion instant mode
-    - StyledButton tactile press & ScreenRouter reduced-motion safety
-    - Strict Presentation-only isolation (zero domain imports in motion_tokens)
-"""
-
 from __future__ import annotations
 
 import ast

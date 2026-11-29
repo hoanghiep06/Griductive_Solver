@@ -1,16 +1,3 @@
-"""
-Thuật toán DPLL SAT Solver thuần Python (TV2 - Huy phụ trách).
-
-Tuân thủ đầy đủ các yêu cầu cốt lõi của đề tài (Mục 4.3):
-1. Unit propagation (Lan truyền mệnh đề đơn vị)
-2. Conflict detection (Phát hiện mâu thuẫn)
-3. Deterministic variable selection (Chọn biến rẽ nhánh tất định)
-4. Recursive branching & backtracking (Rẽ nhánh đệ quy và quay lui)
-5. Trả về SAT (kèm assignment gán biến) hoặc UNSAT
-6. Ghi nhận các chỉ số đo lường (decisions, propagations, backtracks, runtime)
-7. Hỗ trợ đọc và kiểm thử file chuẩn DIMACS (.cnf) độc lập
-"""
-
 import time
 from typing import Dict, Iterable, List, Optional, Set, Tuple
 

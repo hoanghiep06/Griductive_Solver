@@ -1,32 +1,3 @@
-"""CharacterCard QGraphicsObject rendering A01/A02 Suspect Dossier Cards (Phase 3–5).
-
-Strict presentation rules:
-    - Displays ONLY public information from ``PublicCharacterView``.
-    - HIDDEN cards use ``A01_card_back.png`` (shared scaled pixmap) with a dark
-      scrim behind public Cell ID, Name, Profession, and neutral status. NEVER
-      uses crimson/teal or leaks hidden verdict/clue.
-    - REVEALED cards use ``A02_card_front_template.png`` (shared scaled pixmap).
-      CRITICAL Phase 1 rule: A02's bottom-left plaque is pre-painted crimson red,
-      so INNOCENT cards ALWAYS paint an opaque ``INNOCENT_TEAL`` (#41B99A) badge
-      completely covering that plaque, paired with a geometric check icon and
-      bold navy ``INNOCENT`` text.
-    - Phase 5 Motion Extensions:
-        * Physical 3D projective Y-axis card flip (lift + perspective trapezoid +
-          metallic card rim + directional tilt lighting + dynamic shadow +
-          non-mirrored front face switching strictly at 90°).
-        * 3-layer luminous cyan evidence highlight (localized outer halo +
-          crisp cyan accent border + brackets) coexisting cleanly with Gold
-          selection frame and Crimson/Teal verdict badges.
-        * Smooth 150ms hover elevation & 210ms selection transitions respecting
-          ``reduced_motion`` without ever altering grid ``pos()``.
-    - Clue note strip (replaces the old CluePanel): a revealed card carries its
-      own public clue in a strip painted BELOW the card face / name frame. The
-      strip can be collapsed ("spent") to a tiny chip. Hovering the strip emits
-      ``clue_hovered`` / ``clue_hover_left`` so the screen can preview the clue.
-    - Draft marks (Nháp): private ``?`` / suspect / innocent badges on HIDDEN
-      cards. Purely personal memory aids — never reach GameEngine or SAT.
-"""
-
 from __future__ import annotations
 
 import math

@@ -1,5 +1,3 @@
-"""Application screens for Griductive (presentation routing only)."""
-
 from src.gui.screens.about_screen import AboutScreen
 from src.gui.screens.backdrop_screen import BackdropScreen
 from src.gui.screens.gameplay_screen import GameplayScreen

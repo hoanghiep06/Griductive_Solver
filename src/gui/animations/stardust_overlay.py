@@ -1,20 +1,3 @@
-"""AmbientStardustOverlay — Global click-through Shooting Stars, Golden Stardust & Cursor Mist.
-
-Renders three harmonious atmospheric layers across the entire MainWindow without
-modifying any existing screen or card animations:
-  1. Shooting stars with luminous tapered tails, 4-point star heads, and sparks.
-  2. Drifting golden sand / stardust motes with smart edge-weighted luminance.
-  3. Silky circular warm mist / cloud aura ("sương mây vòng tròn") with gentle
-     swirling cloud lobes and dissolving wispy trail puffs gliding behind the
-     cursor across all 5 screens.
-
-Quality & Accessibility:
-- 100% mouse-transparent (``WA_TransparentForMouseEvents``) and non-focusable.
-- Uses a lightweight ``QApplication`` eventFilter only while visible & active
-  (cleanly removed on ``hideEvent`` / ``reduced_motion=True``).
-- Strictly presentation-only: zero domain imports.
-"""
-
 from __future__ import annotations
 
 from dataclasses import dataclass

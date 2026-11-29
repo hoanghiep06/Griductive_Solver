@@ -1,5 +1,3 @@
-"""Real-solver interaction regressions, including cancellation across Qt jobs."""
-
 from pathlib import Path
 from threading import Event
 

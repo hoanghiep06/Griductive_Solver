@@ -1,9 +1,3 @@
-"""Qt orchestration for real play; presentation state stays on GameplayScreen.
-
-SAT requests run in a worker pool. Request generations, session IDs and KB
-versions guard every completion against Load / Restart / Pause races.
-"""
-
 import json
 import logging
 from pathlib import Path

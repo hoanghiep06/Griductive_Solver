@@ -1,5 +1,3 @@
-"""Test check_uniqueness với solver trả về model MỘT PHẦN (biến tự do bị bỏ qua)."""
-
 from itertools import product
 
 from src.agent.uniqueness import (

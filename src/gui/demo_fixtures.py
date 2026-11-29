@@ -1,13 +1,3 @@
-"""Isolated PUBLIC MOCK DATA fixtures for Phase 3–4 standalone GUI demo.
-
-IMPORTANT:
-    - Contains 100% synthetic public presentation data for UI testing/demo.
-    - Contains NO ``hidden_solution``, NO unrevealed clues, NO SAT/DPLL calls,
-      and NEVER reads ``puzzles/*.json`` or ``puzzles/manifest.json``.
-    - Exists strictly for developer UI demonstration before Hiệp's Controller
-      and Tài's Logic Agent are integrated.
-"""
-
 from __future__ import annotations
 
 from src.gui.view_models import (

@@ -1,16 +1,3 @@
-"""Automated QA suite for GRIDUCTIVE Design System V2 — Detective Editorial Redesign.
-
-Verifies:
-1. All V2 Warm Paper / Deep Ink / Brick Red / Antique Brass contrast pairs meet WCAG AA (>= 4.5:1).
-2. ThemeManager resolves the triple-stack Vietnamese typography system and compiles QSS cleanly.
-3. Warm Paper editorial surfaces & accent bars are wired across About, Level Selection,
-   Gameplay Dossier Sidebar (CluePanel / DeductionPanel), and Results screens.
-4. True 3-tier button visual hierarchy on MainMenuScreen and ActionBar.
-5. Responsive geometry across 1280x720, 1366x768, 1600x900, and 1920x1080 across all 5 screens
-   including Gameplay 5x5 without regressions to GameBoard, 3D CardFlipAnimation, or Evidence Glow.
-6. Architectural isolation: zero forbidden imports from src.core / src.solvers / src.encoder / src.agent.
-"""
-
 from __future__ import annotations
 
 import ast

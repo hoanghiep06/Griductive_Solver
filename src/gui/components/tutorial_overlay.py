@@ -1,10 +1,3 @@
-"""Spotlight layer with live widget/scene coordinates and guarded input.
-
-The underlying view supplies rectangles in overlay coordinates. No grid pixel
-sizes are hardcoded here; resize, scroll and graphics-view transforms all use
-the same mapping for painting and hit testing.
-"""
-
 import math
 
 from PySide6.QtCore import QEvent, QPointF, QRectF, Qt, QTimer, Signal

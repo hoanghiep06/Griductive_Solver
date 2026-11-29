@@ -1,5 +1,3 @@
-"""Exercise actual spotlight hit testing, lifecycle and main-game isolation."""
-
 import pytest
 from PySide6.QtCore import QEvent, QPoint, QPointF, Qt
 from PySide6.QtTest import QTest

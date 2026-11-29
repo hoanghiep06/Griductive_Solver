@@ -1,5 +1,3 @@
-"""Core smoke tests and production DPLL/encoder integration for all 15 maps."""
-
 import pytest
 
 from src.agent.entailment import EntailmentChecker, Verdict

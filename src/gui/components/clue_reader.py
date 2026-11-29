@@ -1,5 +1,3 @@
-"""A readable view of one public clue; the clue still belongs to its board card."""
-
 from PySide6.QtCore import Qt
 from PySide6.QtWidgets import QFrame, QHBoxLayout, QLabel, QScrollArea, QSizePolicy, QVBoxLayout, QWidget
 

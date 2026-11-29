@@ -1,22 +1,3 @@
-"""
-semantic_eval.py - Direct Semantic Evaluator (khong qua CNF / SAT).
-
-Kiem tra truc tiep mot trang thai ban co DAY DU (moi o da co gia tri
-Guilty = True / Innocent = False) co thoa man mot manh moi hay khong.
-
-Dung de:
-  * doi chieu (oracle) voi bo ma hoa CNF: CNF + board  <=>  evaluate_clue(...)
-  * debug nhanh, sinh / kiem tra cau do.
-
-Quy uoc giao dien (GIA DINH, xem ASSUMPTIONS.md):
-  * Board : list[list[bool|0|1]]  hoac  dict[(row, col)] -> bool|0|1
-  * Clue  : doi tuong co .type (Enum hoac str) va .params (dict),
-            hoac mot dict {"type": ..., "params": {...}} / {"type": ..., **params}
-  * Cell  : tuple (row, col), chi so tu 0.
-
-Ho tro region_type: ROW, COLUMN, NEIGHBORS, EXPLICIT, ALL (toan ban),
-PROFESSION (danh sach `cells` da duoc validator doi chieu voi nghe nghiep).
-"""
 from __future__ import annotations
 
 import operator

@@ -1,17 +1,3 @@
-"""Core CNF encoder for Griductive clues and public knowledge bases.
-
-Converts the 6 core structured clue templates (FACT, SAME, DIFFERENT,
-EXACTLY, AT_LEAST, AT_MOST) and proved verdicts into standard DIMACS-style
-CNF clauses (list[list[int]]), using VariableMap for deterministic primary
-variables C_i and separate auxiliary variables.
-
-Region types for counting clues: ROW, COLUMN, NEIGHBORS, EXPLICIT, plus
-ALL (whole board / global rule) and PROFESSION (explicit cell list that the
-validator guarantees equals "every character with this profession").
-Extended clue types (PARITY, COUNT_COMPARE, IMPLIES) are delegated to
-``extended_clues``.
-"""
-
 from __future__ import annotations
 
 from dataclasses import dataclass

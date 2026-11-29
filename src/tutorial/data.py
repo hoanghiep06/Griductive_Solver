@@ -1,10 +1,3 @@
-"""Editable tutorial script. Only already-public clues may justify a move.
-
-The puzzle key lives in level.json and never enters the presentation model.
-Rows/columns/neighbors are region forms, not additional clue types. The
-encoder's NO shorthand is taught using the schema-compatible EXACTLY 0.
-"""
-
 from dataclasses import dataclass
 from pathlib import Path
 

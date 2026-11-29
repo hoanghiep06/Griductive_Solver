@@ -1,5 +1,3 @@
-"""Immutable character model used by the Griductive core."""
-
 from dataclasses import dataclass
 
 

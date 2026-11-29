@@ -1,17 +1,3 @@
-"""ResultsScreen — Wide 2-Column Archival "Biên Bản Khép Án" Dossier over Living Noir Desk.
-
-Displays the confirmed ``ResultsView`` metrics supplied by PlayController on a
-cozy moonlit detective office backdrop (lamp glow, rising coffee steam, lens glint,
-moon corona, twinkling city lights, floating golden dust) with a centered 2-column
-vintage notched parchment dossier:
-  - Left column: Khép Án crest with 3D stamp pop celebration, laurel-flanked
-    verdict heading, 100% completion seal, and case ID / grid size metadata.
-  - Right column: 2×2 notched antique-gold metric cards (count-up animation)
-    and SAT deduction query count.
-  - Bottom row: 4 vector-icon action buttons (Chơi lại / Vụ án tiếp theo → /
-    Kho hồ sơ / Trang chủ).
-"""
-
 from __future__ import annotations
 
 import math

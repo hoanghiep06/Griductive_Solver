@@ -1,5 +1,3 @@
-"""Shared visual vocabulary for the investigation desk and guided first case."""
-
 INK = "#203247"
 MUTED_INK = "#586576"
 PAPER = "#FBF6EB"

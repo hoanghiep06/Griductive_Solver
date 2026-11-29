@@ -1,15 +1,3 @@
-"""Tìm tập chứng cứ tối tiểu cho một bước suy luận .
-
-Một bước suy luận "KB ⊨ C" được chứng minh bằng cách chỉ ra KB ∧ ¬C là UNSAT.
-Thông thường KB chứa nhiều manh mối không liên quan đến kết luận. Module này
-dùng thuật toán *xóa dần* (deletion-based minimization) để thu nhỏ KB về một
-tập con tối tiểu (subset-minimal): bỏ bất kỳ manh mối / ô đã chứng minh nào
-khỏi tập này thì ¬C không còn dẫn tới mâu thuẫn.
-
-Module này không import GameEngine / Encoder / DPLL để có thể test độc lập;
-solver chỉ cần có phương thức ``solve(cnf) -> bool``.
-"""
-
 from __future__ import annotations
 
 from typing import Any, Callable, Sequence

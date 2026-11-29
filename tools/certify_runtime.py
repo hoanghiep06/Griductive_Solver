@@ -1,5 +1,3 @@
-"""Exercise the actual production encoder/DPLL on an authored puzzle."""
-
 from src.agent.entailment import EntailmentChecker, Verdict
 from src.agent.uniqueness import check_uniqueness_from_var_map
 from src.core.variable_map import VariableMap

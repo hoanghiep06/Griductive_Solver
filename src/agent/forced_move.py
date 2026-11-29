@@ -1,21 +1,3 @@
-"""Đường suy luận dùng chung, KHÔNG đổi trạng thái game.
-
-Trước đây có hai nơi tự suy luận riêng: ``LogicAgent`` (CLI/benchmark) và
-``GameplaySession.analyze`` (GUI). Module này gom thành một hàm duy nhất,
-``analyze_public_kb``; cả hai nơi cùng gọi nó nên không thể lệch kết quả.
-
-Hàm này thuần túy (pure):
-  - Chỉ đọc ``PublicKBSnapshot``; không gọi ``submit_verdict``, không lật thẻ.
-  - Mọi đối tượng có trạng thái (encoder, checker, solver) do caller truyền vào
-    và thuộc riêng caller. GUI tạo mới cho mỗi lần phân tích nên an toàn khi
-    chạy ở thread nền.
-
-Hai chế độ:
-  - ``target=None``: duyệt ô chưa giải theo thứ tự row-major, trả về ô đầu tiên
-    bị ép buộc (dùng cho Hint, Auto Solve, ``LogicAgent``).
-  - ``target="B2"``: phân loại đúng một ô (dùng khi người chơi tự kết luận).
-"""
-
 from __future__ import annotations
 
 import logging

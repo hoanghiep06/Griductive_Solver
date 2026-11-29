@@ -1,14 +1,3 @@
-"""Public presentation catalog for Detective Case Files (Option 1 — Editorial Naming).
-
-Pure-Python UI display metadata mapping official puzzle IDs (``3x3_01``..``5x5_05``)
-to concise Vietnamese detective case numbers (``#01``..``#15``), editorial titles,
-and localized difficulty labels.
-
-Strictly presentation-only: ZERO imports from ``src.core``, ``src.solvers``,
-``src.encoder``, ``src.agent``, or ``src.controller``; never reads puzzle JSON
-files or hidden solutions.
-"""
-
 from __future__ import annotations
 
 from dataclasses import dataclass

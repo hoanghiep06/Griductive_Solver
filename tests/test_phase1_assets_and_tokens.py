@@ -1,11 +1,3 @@
-"""Deterministic Phase 1 QA tests for V1.2 visual assets, registry, and design tokens.
-
-Runs with pure Python stdlib + pytest (zero PySide6 dependency required).
-Validates asset existence, PNG headers, exact dimensions (including 1440x1080
-for all three revised A06 case covers), manifest consistency, CWD-independent
-asset resolution, graceful missing-asset behavior, and WCAG AA contrast ratios.
-"""
-
 from __future__ import annotations
 
 import os

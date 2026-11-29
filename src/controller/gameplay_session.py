@@ -1,24 +1,3 @@
-"""Public-data adapter around the existing engine, encoder and SAT checker.
-
-No solver algorithms live here. Each analysis uses a fresh variable map so a
-background request cannot mutate the engine's primary/auxiliary mapping.
-
-The reasoning itself (finding the first forced cell and its minimal evidence)
-lives in ``src.agent.forced_move.analyze_public_kb``, the same function the
-LogicAgent uses, so GUI and CLI can never disagree.
-
-Clue projection (``_project_clue``) turns a private domain ``Clue`` into the
-public ``PublicClueView`` (Vietnamese text + which cells it mentions). Besides
-the 6 core types it handles:
-    * PARITY / COUNT_COMPARE
-    * IMPLIES                 -> primary = "nếu" cell, secondary = "thì" cell
-    * region_type ALL         -> scope="ALL"        (global rule)
-    * region_type PROFESSION  -> scope="PROFESSION" (rule over one job)
-    * spatial regions (CORNERS, BORDER, CENTER, halves...) -> labelled via
-      ``scope_label`` / badges; ``scope`` stays "" (the view model only accepts
-      "", "ALL" or "PROFESSION").
-"""
-
 from dataclasses import dataclass
 from pathlib import Path
 from uuid import uuid4

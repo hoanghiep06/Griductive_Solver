@@ -1,17 +1,3 @@
-"""Canonical Asset Registry & Validator for GRIDUCTIVE — Detective Case Files.
-
-Pure Python (standard library only, zero PySide6 dependency) so it can be
-imported and validated from any working directory before or after Qt setup.
-
-Responsibilities:
-    1. Locate the repository's ``assets/`` root independent of CWD.
-    2. Provide centralized, strongly-named asset IDs (no scattered string paths).
-    3. Support opting into non-destructive alpha-cleaned derived PNGs while
-       preserving all 18 original V1.2 files untouched.
-    4. Gracefully report missing assets without crashing domain code.
-    5. Validate ``assets/manifest.json`` and PNG headers/dimensions deterministically.
-"""
-
 from __future__ import annotations
 
 from dataclasses import dataclass

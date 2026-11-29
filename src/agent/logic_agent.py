@@ -1,31 +1,3 @@
-"""Vòng lặp suy luận No-Guess của Logic Agent.
-
-Thuật toán No-Guess Deduction Loop:
-  Lặp cho đến khi không còn nhân vật nào có thể suy luận được:
-    1. Lấy snapshot KB hiện tại (phiên bản + manh mối đã mở + phán quyết đã biết).
-    2. ``find_next_forced`` (không đổi trạng thái): mã hóa KB, duyệt ô chưa giải
-       theo thứ tự row-major, tìm ô *bị ép buộc đầu tiên* và tập chứng cứ tối tiểu.
-       Đây cũng chính là hàm GUI dùng (xem ``forced_move.analyze_public_kb``).
-    3. Nếu tìm thấy:
-       a. Chuyển ClassificationResult → EntailmentResult.
-       b. Gọi GameEngine.submit_verdict() để xác nhận và nhận Clue mới.
-       c. Ghi vết vào DeductionTrace (chứng cứ, manh mối mới, thời gian).
-       d. Tiếp tục vòng lặp (KB đã được cập nhật tự động qua GameEngine).
-    4. Nếu không tìm thấy → kết thúc vòng lặp và ghi trạng thái SOLVED hoặc STUCK.
-
-API:
-  - find_next_forced(): chỉ PHÂN TÍCH, không lật thẻ, không ghi trace. Dùng cho Gợi ý.
-  - step() / hint_step(): phân tích rồi lật ĐÚNG MỘT ô và ghi trace.
-  - iter_steps(): generator, mỗi next() chạy đúng một step() (QTimer / CLI tự nghỉ giữa các bước).
-  - auto_solve(): chạy liên tục (CLI / benchmark).
-
-Thiết kế:
-  - Không nhìn vào hidden solution; chỉ dùng PublicKBSnapshot.
-  - Thứ tự row-major lấy từ GameEngine.get_unsolved_characters().
-  - Encoder/checker được inject là đối tượng của riêng agent (không thread-safe);
-    GUI không dùng LogicAgent mà tự tạo encoder/checker mới cho mỗi lần phân tích.
-"""
-
 from __future__ import annotations
 
 import logging

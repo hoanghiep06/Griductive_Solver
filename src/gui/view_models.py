@@ -1,14 +1,4 @@
-"""Pure-Python public presentation view-models & validation adapters (PROPOSED).
 
-Why this module exists:
-    ``src/shared/dto.py`` (owned by Hiệp per ``docs/STAGE2_SHARED_BASELINE.md``)
-    has not been materialized yet in the repository. These frozen dataclasses
-    mirror ``docs/STAGE2_API_CONTRACT.md`` §B2 field-for-field and are marked
-    PROPOSED. Every ``normalize_*`` helper uses duck-typing so all GUI widgets
-    accept future ``src/shared/dto.py`` objects directly with zero breaking
-    changes and ZERO imports from ``src.core``, ``src.solvers``, ``src.encoder``,
-    ``src.agent``, or ``src.controller``.
-"""
 
 from __future__ import annotations
 

@@ -1,5 +1,3 @@
-"""Readable public clues without changing the investigation or personal notes."""
-
 from dataclasses import replace
 
 import pytest

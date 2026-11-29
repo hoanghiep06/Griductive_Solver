@@ -1,14 +1,3 @@
-"""Qt Stylesheet (QSS) V2 for GRIDUCTIVE — Detective Editorial (Modern Case Files).
-
-All colors, typography stacks (Display Serif / UI Sans / Technical Mono),
-spacing, and border metrics are injected at runtime from
-``src/gui/styles/tokens.py`` via ``ThemeManager`` (zero raw scattered hexes).
-"""
-
-/* -------------------------------------------------------------------------- */
-/* Application & Root Surfaces                                                */
-/* -------------------------------------------------------------------------- */
-
 QMainWindow#GriductiveMainWindow,
 QWidget#GriductiveCentralRoot {
     background-color: {{PAPER_CANVAS}};

@@ -1,5 +1,3 @@
-"""Transient presentation state; never participates in logical proofs."""
-
 from dataclasses import dataclass, field
 
 from src.gui.view_models import ActionResult, HintView

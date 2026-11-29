@@ -1,11 +1,3 @@
-"""GameEngine for Griductive.
-
-This class owns the complete puzzle, including hidden labels and unrevealed
-clues. External components should receive only ``PublicKBSnapshot`` objects.
-A verdict is accepted only when an EntailmentResult proves that the requested
-status is forced by the *current public KB version*.
-"""
-
 from enum import Enum
 from pathlib import Path
 from typing import Any, Optional

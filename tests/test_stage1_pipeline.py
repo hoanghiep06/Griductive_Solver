@@ -1,4 +1,3 @@
-"""Cross-check production bindings against independent direct semantics."""
 import importlib
 import itertools
 import json

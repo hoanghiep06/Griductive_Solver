@@ -1,20 +1,3 @@
-"""
-extended_clues.py - Ma hoa cac loai manh moi mo rong sang CNF.
-
-  * PARITY        : so o Guilty trong mot tap o la chan / le.
-  * COUNT_COMPARE : so sanh so o Guilty cua hai vung (<, <=, ==, !=, >=, >).
-  * IMPLIES       : dieu kien keo theo  (o A co trang thai X)  =>  (o B co trang thai Y).
-
-Giao dien (GIA DINH, xem ASSUMPTIONS.md):
-  vm.cell_var(r, c) -> int   # bien DIMACS (>0) cua IsGuilty(r, c)
-  vm.new_aux()      -> int   # bien phu moi (>0), dung cho Tseitin
-Ket qua: list[list[int]] - cac clause theo quy uoc DIMACS.
-
-Dac diem ma hoa: moi bien phu duoc dinh nghia DAY DU (<=>) theo cac bien o,
-nen voi mot ban co day du, gia tri bien phu bi xac dinh duy nhat. Dieu nay
-giu nguyen so nghiem khi UniquenessChecker chi can chan cac bien o.
-IMPLIES khong dung bien phu: chi la mot clause [-A, B].
-"""
 from __future__ import annotations
 
 from typing import Any, List, Mapping, Sequence, Union

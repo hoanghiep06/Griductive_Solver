@@ -1,15 +1,3 @@
-"""Package src.agent — Tác tử suy luận Logic cho Griductive.
-
-Exports chính:
-  - LogicAgent, create_logic_agent  : Vòng lặp suy luận No-Guess (logic_agent)
-  - DeductionTrace, DeductionStep   : Ghi vết suy luận chi tiết (deduction_trace)
-  - SATMetrics, build_step          : Tiện ích metrics cho trace
-  - UniquenessResult, UniquenessStatus,
-    check_uniqueness,
-    check_uniqueness_from_var_map   : Kiểm tra nghiệm duy nhất (uniqueness)
-  - EntailmentChecker               : Kiểm tra hệ quả logic qua SAT (entailment)
-"""
-
 from src.agent.deduction_trace import (
     DeductionStep,
     DeductionTrace,

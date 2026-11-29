@@ -1,5 +1,3 @@
-"""StyledPanel reusable container supporting Nocturne & Warm Paper Dossier surfaces."""
-
 from __future__ import annotations
 
 from typing import Optional

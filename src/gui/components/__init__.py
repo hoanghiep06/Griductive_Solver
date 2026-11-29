@@ -1,5 +1,3 @@
-"""Reusable PySide6 UI primitives, CharacterCard & Phase 4 Dashboard Components."""
-
 from src.gui.components.action_bar import ActionBar
 from src.gui.components.asset_image_view import AssetImageView, ImageScaleMode
 from src.gui.components.case_tile import CaseTile

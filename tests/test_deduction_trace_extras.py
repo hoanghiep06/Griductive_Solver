@@ -1,5 +1,3 @@
-"""Test các tính năng mới của DeductionTrace: trạng thái, clear, nạp lại từ JSON, thời gian."""
-
 import json
 
 import pytest

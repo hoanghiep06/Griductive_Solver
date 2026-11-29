@@ -1,18 +1,3 @@
-"""Comprehensive automated Phase 4 tests for Dashboard, Evidence & Supporting Screens.
-
-Covers all 47+ test requirements from Phase 4 Section 18 (18.1 – 18.7):
-    - 18.1 CluePanel (1–14)
-    - 18.2 DeductionPanel & HintBox (15–22)
-    - 18.3 ActionBar & GameState enablement (23–32)
-    - 18.4 ProgressPanel & GameStatus (33–39)
-    - 18.5 Supporting Screens: MainMenu, LevelSelection (15 cases + A06), Results (A07) (40–47)
-    - 18.6 Responsive & GĐ3 Regression across 1280×720, 1366×768, 1600×900, 1920×1080 × 3×3/4×4/5×5
-    - 18.7 Architecture & Domain/Privacy Isolation (fresh Python subprocess)
-
-Run headlessly with:
-    QT_QPA_PLATFORM=offscreen PYTEST_QT_API=pyside6 .venv/bin/python -m pytest tests/gui/test_phase4_dashboard_and_screens.py -v
-"""
-
 from __future__ import annotations
 
 from dataclasses import dataclass

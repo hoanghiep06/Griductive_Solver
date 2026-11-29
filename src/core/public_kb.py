@@ -1,5 +1,3 @@
-"""Public Knowledge Base: revealed clues and proved verdicts only."""
-
 from dataclasses import dataclass
 from types import MappingProxyType
 from typing import Mapping

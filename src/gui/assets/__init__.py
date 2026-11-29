@@ -1,5 +1,3 @@
-"""Portrait asset registry package for GRIDUCTIVE character portraits."""
-
 from src.gui.assets.portrait_registry import (
     PortraitAssetEntry,
     PortraitMappingEntry,

@@ -1,33 +1,3 @@
-"""Kiểm tra tính duy nhất nghiệm toàn bàn cờ .
-
-Nguyên lý (Blocking clause):
-  1. Tìm nghiệm đầu tiên M₁ bằng DPLLSolver.solve_with_model().
-  2. Xây dựng mệnh đề phủ định M₁ (blocking clause):
-       ¬M₁ = (¬x₁ ∨ ¬x₂ ∨ … ∨ ¬xₙ)
-     trong đó mỗi xᵢ là literal của biến *primary* theo giá trị trong M₁
-     (nếu M₁[var]=True thì đưa vào -var, ngược lại +var).
-  3. Giải lại CNF ∧ ¬M₁:
-       - UNSAT  →  nghiệm duy nhất (UNIQUE).
-       - SAT    →  tồn tại ít nhất nghiệm thứ hai (NON_UNIQUE), trả về cả M₂.
-  4. Trả về ``UniquenessResult`` bất biến với chi tiết đầy đủ.
-
-Model một phần (partial model):
-  DPLL có thể kết thúc khi mọi mệnh đề đã thỏa mãn mà vẫn còn biến primary chưa
-  được gán (biến tự do). Nếu chỉ lặp trên ``model.items()``, blocking clause sẽ
-  thiếu các biến đó, ngắn hơn M₁ đầy đủ và chặn luôn cả những nghiệm khác
-  (khác M₁ ở biến tự do) → có thể báo UNIQUE sai. Vì vậy mọi biến primary thiếu
-  trong model được *hoàn thiện* với giá trị False (một phép gán hợp lệ vì biến
-  tự do nhận giá trị nào cũng thỏa CNF), và blocking clause luôn lặp trên toàn bộ
-  ``primary_var_ids``.
-
-Giới hạn rõ ràng:
-  - Chỉ hoạt động trên *biến primary* (Character verdicts). Biến auxiliary
-    (Tseitin) bị loại khỏi blocking clause vì chúng không thuộc về nghiệm
-    của puzzle.
-  - Nếu CNF rỗng (không có ràng buộc nào), mọi phép gán đều là nghiệm → NON_UNIQUE.
-  - Caller cần đảm bảo CNF đã được mã hóa đầy đủ trước khi gọi hàm này.
-"""
-
 from __future__ import annotations
 
 from dataclasses import dataclass

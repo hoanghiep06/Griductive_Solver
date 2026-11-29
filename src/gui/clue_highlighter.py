@@ -1,12 +1,3 @@
-"""Visual ClueHighlighter helper for GameBoard (Phase 3–5).
-
-Strict responsibility boundary (``docs/STAGE2_SHARED_BASELINE.md`` §5 & §9.4):
-    - ONLY applies/clears luminous cyan highlight visuals on ``CharacterCard``
-      items matching the cell IDs supplied by Hiệp's Controller.
-    - NEVER parses ``Clue.parameters``, NEVER resolves ROW/COLUMN/NEIGHBORS
-      regions, and NEVER touches ``GameEngine`` or SAT solvers.
-"""
-
 from __future__ import annotations
 
 from dataclasses import dataclass, field

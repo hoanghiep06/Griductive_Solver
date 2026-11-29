@@ -1,10 +1,3 @@
-"""Immutable, normalized clue model.
-
-The JSON representation uses ``type`` and ``parameters``. The model keeps
-parameters separate from clue identity so clues can be traced independently
-from their owner characters.
-"""
-
 from dataclasses import dataclass
 from types import MappingProxyType
 from typing import Any, Mapping

@@ -1,5 +1,3 @@
-"""Clue strips under cards, spent-clue collapsing, and Nháp (scratchpad + draft marks)."""
-
 from __future__ import annotations
 
 from src.gui.app import build_main_window

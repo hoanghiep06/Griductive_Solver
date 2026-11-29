@@ -1,15 +1,3 @@
-"""Animate UI Motion Token System adapted for PySide6 / Qt6.
-
-Translates the Animate UI motion language (springs, role-based cubic-bezier
-curves, scales, shifts, staggers, and global tempo scaling) into deterministic,
-presentation-only Qt6 primitives with zero domain dependencies.
-
-References (Animate UI skill):
-    - tokens.md: spring.*, transition.*, ease.*, scale.*, shift.*, stagger.*, tempo
-    - rules.md:  A1 (reduced motion), B1 (springs first), B2 (curves by role),
-                 B4 (press-only scale), B8 (one token set, one tempo)
-"""
-
 from __future__ import annotations
 
 from dataclasses import dataclass

@@ -1,9 +1,3 @@
-"""Centralized project metadata, team roster, and external links for GRIDUCTIVE.
-
-Pure-Python configuration module (zero PySide6 dependency) so GitHub / YouTube
-URLs and team information are maintained in a single authoritative place.
-"""
-
 from __future__ import annotations
 
 from dataclasses import dataclass

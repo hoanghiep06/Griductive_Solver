@@ -1,5 +1,3 @@
-"""Launch Griductive with the real solver-backed gameplay controller."""
-
 from src.gui.app import main
 
 

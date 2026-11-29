@@ -1,11 +1,3 @@
-"""Centralized ThemeManager V2 for PySide6 presentation layer.
-
-Renders ``src/gui/styles/styles.qss`` from ``src/gui/styles/tokens.py`` so no
-raw hex colors, font families, or spacing magic numbers are duplicated across
-widgets, and resolves verified Vietnamese-capable Display Serif, UI Sans, and
-Technical Mono font families from ``QFontDatabase``.
-"""
-
 from __future__ import annotations
 
 from pathlib import Path

@@ -1,5 +1,3 @@
-"""Validated puzzle aggregate used internally by GameEngine."""
-
 from dataclasses import dataclass
 from types import MappingProxyType
 from typing import Mapping

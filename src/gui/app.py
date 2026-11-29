@@ -1,9 +1,3 @@
-"""PySide6 launcher: real gameplay by default, isolated preview with --demo.
-
-Widget construction stays domain-free. Only main() imports the application
-controller, keeping standalone UI previews and widget tests independent.
-"""
-
 from __future__ import annotations
 
 import sys

@@ -1,16 +1,3 @@
-"""Comprehensive Phase J automated tests for Evidence & Reasoning UI Redesign.
-
-Covers Section 14 (J1–J5):
-    - J1: 8 Vietnamese Clue Icons (RGBA 512x512, manifest mapping, fallback, High-DPI)
-    - J2: Evidence Ledger & Cards (hierarchy, chips, custom editorial check toggle,
-          selection without layout shift, 10+ clue scrolling, signal preservation)
-    - J3: Investigation Notebook Deduction Timeline (empty state, append/replace/clear,
-          timeline rail ordering, truthful verdict colors, smart scroll preservation,
-          zero fabricated proof steps)
-    - J4: Compact Collapsible Hint UI (show/hide, expand/collapse, long hints, zero spoiler)
-    - J5: Sleek ProgressPanel (0/25, 2/25, 25/25, zero-safe, never infers SOLVED)
-"""
-
 from __future__ import annotations
 
 import pytest

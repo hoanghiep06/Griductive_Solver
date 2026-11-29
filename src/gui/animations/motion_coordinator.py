@@ -1,15 +1,3 @@
-"""MotionCoordinator — Presentation-only animation lifecycle manager (Phase 5.5).
-
-Manages visual animation lifecycles for ``GameBoard`` without containing ANY
-game logic, SAT calls, or Controller orchestration:
-    - Single active card reveal flip with reentrancy guard
-    - Explicit lifecycle states: IDLE, PREPARING, ANIMATING, COMPLETING, CANCELLED
-    - Strict separation between successful completion (``animation_finished``)
-      and cancellation (``animation_cancelled`` — NEVER emits ``animation_finished``)
-    - Generation tokening to drop stale callbacks after Restart / Load / close
-    - Reduced-motion mode delivering queued completion so Controller never deadlocks
-"""
-
 from __future__ import annotations
 
 from enum import Enum

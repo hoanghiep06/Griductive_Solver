@@ -1,13 +1,3 @@
-"""
-Bộ Unit Test độc lập cho thuật toán DPLL SAT Solver (TV2 - Huy).
-Kiểm thử toàn diện:
-1. Trường hợp rỗng và đơn vị (Unit Clause, Empty Formula, Empty Clause)
-2. Kiểm tra tính SAT và tính đúng đắn của Model trả về
-3. Kiểm tra tính UNSAT (Mâu thuẫn logic)
-4. Kiểm tra các bộ đếm đo lường (Decisions, Propagations, Backtracks, Runtime)
-5. Kiểm thử độc lập bằng chuỗi/file chuẩn DIMACS (.cnf)
-"""
-
 import unittest
 from src.solvers.dpll import DPLLSolver
 
