@@ -219,16 +219,13 @@ Mỗi puzzle là một tệp JSON tuân theo [`schemas/puzzle.schema.json`](sche
 
 ## Nhóm phát triển
 
-- Mai Hoàng Hiệp — Điều phối và tích hợp hệ thống
-- Nguyễn Hoài Phước — Kỹ sư giao diện người dùng
-- Phan Nguyễn Gia Huy — Kiểm thử và đánh giá hiệu năng
-- Phan Thế Phong — Tài liệu và báo cáo đồ án
-- Nguyễn Đức Tài — Tác tử suy luận logic
+- Mai Hoàng Hiệp 
+- Nguyễn Hoài Phước
+- Phan Nguyễn Gia Huy
+- Phan Thế Phong
+- Nguyễn Đức Tài
 
 ## Đóng góp
 
-Mọi đóng góp đều được hoan nghênh. Vui lòng tạo issue để mô tả lỗi hoặc đề xuất, sau đó gửi pull request kèm test phù hợp. Không đưa đáp án puzzle vào log, ảnh chụp hoặc mô tả issue nếu không thật sự cần thiết.
+Mọi đóng góp đều được hoan nghênh. Vui lòng tạo issue để mô tả lỗi hoặc đề xuất, sau đó gửi pull request kèm test phù hợp. 
 
-## Giấy phép
-
-Repository hiện chưa kèm tệp `LICENSE`. Mã nguồn vì vậy chưa được cấp quyền sử dụng, sửa đổi hoặc phân phối lại ngoài các quyền mặc định của nền tảng. Nhóm phát triển nên bổ sung giấy phép phù hợp trước khi phát hành dự án như một dự án mã nguồn mở.
